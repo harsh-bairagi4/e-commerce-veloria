@@ -108,11 +108,7 @@ const verifyStripe = async(req, res)=>{
     }
 }
 
-// Placing order using Razorpay Method
 
-const placeOrderRazorpay = async (req, res)=>{
-
-}
 
 // All Orders data for Admin Panel
 
