@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@400..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Active Nav underline */
+a.active hr {
+  display: block;
+}
+
+/* Global font */
+* {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Luxury heading / brand font */
+.playfair {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+}
+.particles-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* Mobile nav active state */
+@media (max-width: 640px) {
+  a.active {
+    background-color: black;
+    color: white;
+  }
+}
