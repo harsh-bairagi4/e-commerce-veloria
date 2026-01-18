@@ -5,7 +5,7 @@ import 'dotenv/config'
 
 // Gloabal variables
 const currency = 'inr'
-const deliveryCharge = 10
+const deliveryCharge = 50
 
 // Gateway initialize
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
